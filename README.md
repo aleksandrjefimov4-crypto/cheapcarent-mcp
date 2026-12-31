@@ -99,6 +99,8 @@ Gemini CLI:
 gemini extensions install https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp
 ```
 
+Kiro: [Add to Kiro](https://kiro.dev/launch/mcp/add?name=cheapcarent&config=%7B%22url%22%3A%20%22https%3A//cheapcarent.com/mcp%22%2C%20%22disabled%22%3A%20false%2C%20%22autoApprove%22%3A%20%5B%5D%7D)
+
 Cursor `mcp.json`:
 
 ```json
@@ -143,3 +145,15 @@ ChatGPT custom connector: add an MCP server with URL `https://cheapcarent.com/mc
 Published to the official MCP Registry on 2026-11-14 as `com.cheapcarent/search` 1.0.0 (remote `https://cheapcarent.com/mcp`): https://registry.modelcontextprotocol.io/v0.1/servers?search=cheapcarent
 
 Domain auth is HTTP: `https://cheapcarent.com/.well-known/mcp-registry-auth` serves the Ed25519 public record. The private signing key is not in this repository. To publish a new version, bump `version` in `server.json` and publish with `mcp-publisher`.
+
+## Privacy and support
+
+Privacy policy: https://cheapcarent.com/privacy
+
+Terms: https://cheapcarent.com/terms
+
+Support: ceo@cheapcarent.com or https://cheapcarent.com/contact
+
+
+
+
