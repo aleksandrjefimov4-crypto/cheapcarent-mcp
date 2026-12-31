@@ -1,0 +1,24 @@
+{
+  "name": "cheapcarent",
+  "displayName": "CheapCarRent",
+  "description": "Compare rental car offers at cities and airports worldwide to find the best prices for your trip",
+  "shortDescription": "Compare car rental prices",
+  "homepage": "https://cheapcarent.com",
+  "repository": "https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp",
+  "keywords": [
+    "cheapcarent",
+    "cheapcarent car rental",
+    "cheapcarrent"
+  ],
+  "author": {
+    "name": "CheapCarRent",
+    "url": "https://cheapcarent.com"
+  },
+  "version": "1.0.2",
+  "license": "MIT",
+  "mcpServers": {
+    "cheapcarent": {
+      "url": "https://cheapcarent.com/mcp"
+    }
+  }
+}
