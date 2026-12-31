@@ -1,0 +1,11 @@
+{
+  "name": "cheapcarent",
+  "version": "1.0.2",
+  "description": "Search and compare rental cars with CheapCarRent at 15,000 pickup points in 46 countries. Read-only, no API key required.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cheapcarent": {
+      "httpUrl": "https://cheapcarent.com/mcp"
+    }
+  }
+}
