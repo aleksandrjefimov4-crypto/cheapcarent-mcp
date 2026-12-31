@@ -153,7 +153,3 @@ Privacy policy: https://cheapcarent.com/privacy
 Terms: https://cheapcarent.com/terms
 
 Support: ceo@cheapcarent.com or https://cheapcarent.com/contact
-
-
-
-
