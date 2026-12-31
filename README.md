@@ -93,6 +93,12 @@ No cookies and no API key.
 
 These samples use the public URL. They contain no secrets and no prices.
 
+Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp
+```
+
 Cursor `mcp.json`:
 
 ```json
