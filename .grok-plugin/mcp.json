@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cheapcarent": {
+      "type": "http",
+      "url": "https://cheapcarent.com/mcp"
+    }
+  }
+}
